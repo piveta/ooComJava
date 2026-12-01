@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>br.com.oocomjava</groupId>
+  <artifactId>exemplos-primeira-edicao</artifactId>
+  <version>1.0.0-SNAPSHOT</version>
+  <packaging>pom</packaging>
+  <properties>
+    <maven.compiler.release>25</maven.compiler.release>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <pgjdbc.version>42.7.7</pgjdbc.version>
+  </properties>
+  <modules>
+    <module>cap01-introducao</module>
+    <module>cap02-orientacao-a-objetos</module>
+    <module>cap03-acesso-a-dados</module>
+    <module>cap04-interfaces-e-colecoes</module>
+    <module>cap05-tipos-genericos</module>
+    <module>cap06-dao</module>
+    <module>cap07-excecoes</module>
+  </modules>
+  <build>
+    <sourceDirectory>${project.basedir}/src</sourceDirectory>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.14.1</version>
+      </plugin>
+    </plugins>
+  </build>
+</project>
